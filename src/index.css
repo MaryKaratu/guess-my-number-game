@@ -10,6 +10,10 @@ html {
   background-color: #222;
 }
 
+html.winner {
+  background-color: rgb(97, 235, 28);
+}
+
 .header {
   position: relative;
   height: 35vh;
@@ -23,7 +27,7 @@ h1 {
   width: 100%;
   top: 52%;
   left: 50%;
-  transform: translate(-50%, 50%);
+  transform: translate(-50%, -50%);
 }
 
 .between {
